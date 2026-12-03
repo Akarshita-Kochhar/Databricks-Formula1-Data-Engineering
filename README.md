@@ -84,6 +84,54 @@ An interactive analytical dashboard developed using Databricks SQL to transform 
 - Analytical consumption of curated Gold-layer datasets.
 - Data-driven exploration of Formula 1 performance metrics.
 
+## ⚙️ Pipeline Orchestration & Execution Evidence
+
+The Formula 1 Lakehouse pipeline is orchestrated using **Azure Databricks Workflows**, enabling structured execution, dependency management, and monitoring of full-refresh and incremental processing workflows.
+
+### 1. Incremental Batch Processing
+
+**Job:** `job_formula1_incremental_batch_operation`
+
+Implements batch-oriented incremental ingestion with controlled processing and batch-specific execution.
+
+**Execution Screenshot:**
+
+![Incremental Batch Operation](execution-evidence/incremental-batch-operation.png)
+
+---
+
+### 2. Lakehouse Full Refresh
+
+**Job:** `job_formula1_lakehouse_full_refresh`
+
+Orchestrates the full-refresh workflow across the configured Lakehouse processing stages.
+
+**Execution Screenshot:**
+
+![Lakehouse Full Refresh](execution-evidence/lakehouse-full-refresh.png)
+
+---
+
+### 3. Lakehouse Incremental Refresh
+
+**Job:** `job_formula1_lakehouse_incremental_refresh`
+
+Executes incremental Lakehouse refresh operations to process newly ingested or updated data.
+
+**Execution Screenshot:**
+
+![Lakehouse Incremental Refresh](execution-evidence/lakehouse-incremental-refresh.png)
+
+---
+
+### Orchestration Capabilities
+
+- Databricks Workflows-based job orchestration
+- Multi-task execution and task dependency management
+- Batch-oriented incremental processing
+- Full-refresh and incremental-refresh strategies
+- Job execution monitoring and task-level status tracking
+
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
