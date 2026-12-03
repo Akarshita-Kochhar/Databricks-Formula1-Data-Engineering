@@ -66,13 +66,13 @@ An incremental processing framework designed to identify, track and process newl
 ![Driver Championship Standings](Formula1-Analytics-Dashboard/screenshots/driver-championship-standings.png.png)
 
 ### 2. Constructor Championship Standings
-![Constructor Championship Standings](Formula1-Analytics-Dashboard/screenshots/constructor-championship-standings.png)
+![Constructor Championship Standings](Formula1-Analytics-Dashboard/screenshots/constructor-championship-standings.png.png)
 
 ### 3. Dominant Drivers of All Time
-![Dominant Drivers of All Time](Formula1-Analytics-Dashboard/screenshots/dominant-drivers-all-time.png)
+![Dominant Drivers of All Time](Formula1-Analytics-Dashboard/screenshots/dominant-drivers-all-time.png.png)
 
 ### 4. Dominant Teams of All Time
-![Dominant Teams of All Time](Formula1-Analytics-Dashboard/screenshots/dominant-teams-all-time.png)
+![Dominant Teams of All Time](Formula1-Analytics-Dashboard/screenshots/dominant-teams-all-time.png.png)
 
 An interactive analytical dashboard developed using Databricks SQL to transform curated Gold-layer datasets into meaningful Formula 1 insights.
 
