@@ -16,6 +16,8 @@ The platform is organised into three interconnected components:
 
 ## 🏗️ Solution Architecture
 
+![Formula 1 Lakehouse Architecture](architecture/formula1-lakehouse-architecture.png)
+
 The platform follows a Medallion Architecture to progressively transform raw data into business-ready analytical datasets.
 
 **Data Sources → Landing Zone → Bronze → Silver → Gold → Analytics Dashboard**
